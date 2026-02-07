@@ -1,0 +1,5 @@
+{
+  "name": "TrussCalc NBR8800",
+  "description": "Uma calculadora avançada de treliças metálicas baseada na norma brasileira NBR 8800, permitindo análise estrutural, verificação de estados limites e visualização geométrica completa.",
+  "requestFramePermissions": []
+}
